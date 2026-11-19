@@ -1,0 +1,8 @@
+data/
+__pycache__/
+*.pyc
+.DS_Store
+results_*/per_subject/
+*.zip
+.claude/
+results_synthetic/
